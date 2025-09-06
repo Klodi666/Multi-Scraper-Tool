@@ -1,0 +1,49 @@
+Features ✨
+
+This unified script provides a modular approach to scraping, offering the following capabilities:
+
+    General Website/URL Scraper: Extracts emails from a list of URLs and can optionally crawl internal links on a website to find more emails.
+
+    Search Engine Email Scraper: Searches popular search engines (Google, Bing, Yahoo, DuckDuckGo) for public email addresses using specified keywords.
+
+    Facebook Public Contacts Scraper: Identifies and extracts publicly available email addresses and phone numbers from Facebook business pages and profiles.
+
+    LinkedIn Name & URL Extractor: Finds names and profile URLs of professionals on LinkedIn based on keywords and saves them to a CSV file.
+
+    Yellow Pages Business Scraper: Gathers detailed business information, including names, phone numbers, addresses, and websites, from Yellow Pages, with an added feature to scrape emails from the extracted websites.
+
+Prerequisites 📋
+
+To run this script, you need to have Python 3.x installed. The following libraries are required:
+
+    requests
+
+    beautifulsoup4
+
+You can install these libraries using pip:
+Bash
+
+pip install requests beautifulsoup4
+
+How to Use 🚀
+
+    Clone the repository:
+    Bash
+
+git clone https://github.com/Klodi666/Multi-Scraper-Tool
+cd Multi-Scraper-Tool
+
+Run the script:
+Bash
+
+    python multi_scraper.py
+
+    Choose an option: A main menu will appear, prompting you to select one of the five scraping tools. Follow the on-screen instructions for each specific scraper.
+
+Output 📁
+
+Each scraper saves its results to a separate CSV file in the same directory. The output files are named descriptively to match the scraper's function (e.g., emails.csv, facebook_contacts_with_names.csv, linkedin_profiles.csv).
+
+Disclaimer ⚖️
+
+This tool is intended for ethical and legal use only. Please be mindful of the websites you scrape and respect their robots.txt files and terms of service. Unauthorized or excessive scraping can lead to your IP address being blocked. The user assumes all responsibility for their actions when using this script.
